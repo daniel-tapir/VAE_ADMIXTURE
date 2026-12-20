@@ -1,0 +1,5 @@
+numpy
+torch>=2.0
+cython
+setuptools
+tensorboard
